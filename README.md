@@ -127,9 +127,24 @@ jupyter notebook Parkinson_Detection_and_Predictivation_System.ipynb
 
 ## 📚 References
 
-- Little, M.A. et al. (2007). *Exploiting Nonlinear Recurrence and Fractal Scaling Properties for Voice Disorder Detection.* BioMedical Engineering OnLine.
+- Little, M.A. et al. (2007). *Exploiting Nonlinear Recurrence and Fractal Scaling Properties
+  for Voice Disorder Detection.* BioMedical Engineering OnLine.
 - [UCI ML Repository – Parkinson's Dataset](https://archive.ics.uci.edu/ml/datasets/parkinsons)
 
+---
+
+### 🔬 Related Work by the Author
+
+- **Akça, S.B.** (2026). *Sensor Technologies in Parkinson's Disease Diagnosis.*
+  A comprehensive review covering motor biomarker sensors (IMU, EMG, accelerometer),
+  neurophysiological sensors (EEG, ERG), molecular biosensors (aptamer-based, antibody-based,
+  nanomaterial-supported optical sensors), and multimodal AI/ML fusion systems.
+
+- **Akça, S.B.** (2025). *LC DNA Aptamer Optical Biosensor for Diagnosing Parkinson's Disease
+  by α-syn Analysis.*
+  Design and methodology of a liquid crystal-based optical biosensor using DNA aptamers
+  (F5R1, Kd = 2.4 nM) on porous silicon membranes for sensitive detection of
+  alpha-synuclein in saliva samples.
 ---
 
 ## 🙋 Author
