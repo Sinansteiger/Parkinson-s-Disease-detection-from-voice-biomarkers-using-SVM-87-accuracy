@@ -132,11 +132,8 @@ jupyter notebook Parkinson_Detection_and_Predictivation_System.ipynb
 
 ---
 
-## 👤 Author
+## 🙋 Author
 
-**YOUR NAME**
-🔗 [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
-
----
-
-<p align="center">Made with ❤️ for early disease detection</p>
+**Sinan Berke AKÇA**
+- GitHub: [@Sinansteiger](https://github.com/Sinansteiger)
+- LinkedIn: [linkedin.com/in/sinan-berke-akça-623716256](https://www.linkedin.com/in/sinan-berke-akça-623716256)
